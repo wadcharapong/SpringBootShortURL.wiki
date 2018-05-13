@@ -7,4 +7,7 @@ this project is Example Spring boot for me
 * sign in
 * sign up
 * connect mongoDB
-
+## technology
+* spring boot
+* mongoDB
+* front-end (JSP)
